@@ -1,0 +1,15 @@
+#include<iostream>
+using namespace std;
+int main(){
+char C,x ;
+
+cin>>C;
+ if(C=='z'){
+    x='a';
+ }
+ else{
+x=C+1;
+  }
+  cout<<x<<"\n";
+return 0;
+}
